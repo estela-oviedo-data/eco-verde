@@ -1,0 +1,64 @@
+/* =========================================================
+   EcoVerde — menta, hoja, girasol y maceta coral
+   ========================================================= */
+:root {
+  --menta: #E9F7EF;
+  --hoja: #2D6A4F;
+  --hoja-clara: #52B788;
+  --girasol: #FFD60A;
+  --maceta: #FF6B6B;
+  --tierra: #1B3A2B;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Nunito", system-ui, sans-serif; background: var(--menta); color: var(--tierra); line-height: 1.6; }
+h1, h2, h3, .logo { font-family: "Fraunces", Georgia, serif; }
+
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 6vw; }
+.logo { font-size: 1.7rem; font-weight: 900; color: var(--hoja); text-decoration: none; }
+.logo span { color: var(--maceta); }
+.favs { font-weight: 800; color: var(--maceta); }
+:focus-visible { outline: 3px solid var(--maceta); outline-offset: 3px; }
+
+.hero { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: 2rem; padding: 3rem 6vw 5rem; }
+.hero h1 { font-size: clamp(2.6rem, 6.5vw, 5.2rem); font-weight: 900; line-height: 1; color: var(--hoja); }
+.hero p { font-size: 1.2rem; margin: 1.3rem 0 2rem; max-width: 42ch; }
+.maceta { width: 100%; max-width: 320px; justify-self: center; background: var(--girasol); border-radius: 50% 50% 40% 60%; padding: 1.5rem; }
+.hojas { transform-origin: 100px 150px; animation: brisa 4s ease-in-out infinite; }
+@keyframes brisa { 50% { transform: rotate(4deg); } }
+
+.btn { display: inline-block; background: var(--hoja); color: #fff; border: 0; padding: .9rem 1.8rem; border-radius: 999px; font: inherit; font-weight: 800; text-decoration: none; cursor: pointer; }
+.btn:hover { background: var(--tierra); }
+
+section h2 { font-size: clamp(2rem, 4.5vw, 3rem); color: var(--hoja); margin-bottom: 1.5rem; }
+.test, .catalogo { padding: 4rem 6vw; max-width: 1150px; margin: 0 auto; }
+.test { background: #fff; border-radius: 40px; }
+#formTest { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; }
+fieldset { border: 2px solid var(--hoja-clara); border-radius: 20px; padding: 1.2rem; }
+legend { font-weight: 800; padding: 0 .5rem; }
+fieldset label { display: flex; gap: .5rem; padding: .35rem 0; cursor: pointer; }
+fieldset input { accent-color: var(--hoja); }
+#formTest .btn { grid-column: 1 / -1; justify-self: start; }
+
+.recomendacion { margin-top: 2rem; display: grid; grid-template-columns: auto 1fr; gap: 1.5rem; align-items: center; background: var(--girasol); border-radius: 24px; padding: 1.5rem 2rem; }
+.recomendacion[hidden] { display: none; }
+.recomendacion .icono { font-size: 4.5rem; }
+.recomendacion h3 { font-size: 1.8rem; }
+
+.filtros { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+.filtros button { font: inherit; font-weight: 700; border: 2px solid var(--hoja); background: transparent; color: var(--hoja); padding: .45rem 1rem; border-radius: 999px; cursor: pointer; }
+.filtros button[aria-pressed="true"] { background: var(--hoja); color: #fff; }
+
+.plantas { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.3rem; }
+.planta { background: #fff; border-radius: 24px; padding: 1.3rem; position: relative; }
+.planta .icono { font-size: 3.5rem; background: var(--fondo); border-radius: 18px; text-align: center; padding: 1rem 0; }
+.planta h3 { font-size: 1.3rem; margin-top: .8rem; }
+.planta p { font-size: .92rem; color: #4a6b5a; }
+.planta .precio { font-weight: 800; margin-top: .5rem; }
+.corazon { position: absolute; top: 1.6rem; right: 1.6rem; background: #fff; border: 0; border-radius: 50%; width: 40px; height: 40px; font-size: 1.3rem; cursor: pointer; color: #b9c9c0; }
+.corazon[aria-pressed="true"] { color: var(--maceta); animation: latido .4s; }
+@keyframes latido { 50% { transform: scale(1.3); } }
+
+.pie { text-align: center; padding: 2rem; color: #4a6b5a; }
+
+@media (max-width: 720px) { .hero { grid-template-columns: 1fr; } .recomendacion { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }

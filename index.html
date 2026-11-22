@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EcoVerde: vivero online. Respondé tres preguntas y descubrí qué planta va con tu casa y tu ritmo de vida.">
+  <title>EcoVerde · Encontrá tu planta ideal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#" class="logo">eco<span>verde</span></a>
+    <span class="favs">♥ <span id="totalFavs">0</span> guardadas</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Plantas que sobreviven a tu vida real.</h1>
+        <p>Contanos cuánta luz tenés y cuánto tiempo le podés dedicar. Te recomendamos la planta justa.</p>
+        <a class="btn" href="#test">Hacer el test</a>
+      </div>
+      <!-- Maceta dibujada con SVG; las hojas se mecen -->
+      <svg class="maceta" viewBox="0 0 200 240" aria-hidden="true">
+        <g class="hojas">
+          <path d="M100 150 C60 120 40 70 70 40 C90 80 100 110 100 150Z" fill="#2D6A4F"/>
+          <path d="M100 150 C140 120 165 75 135 35 C112 80 102 110 100 150Z" fill="#40916C"/>
+          <path d="M100 150 C95 100 100 50 100 15 C115 55 110 105 100 150Z" fill="#52B788"/>
+        </g>
+        <path d="M50 150 H150 L135 230 H65 Z" fill="#FF6B6B"/>
+        <rect x="44" y="142" width="112" height="18" rx="6" fill="#E85555"/>
+      </svg>
+    </section>
+
+    <section class="test" id="test">
+      <h2>Tu planta en 3 preguntas</h2>
+      <form id="formTest">
+        <fieldset>
+          <legend>¿Cuánta luz entra donde la vas a poner?</legend>
+          <label><input type="radio" name="luz" value="poca" required> Poca, es un rincón</label>
+          <label><input type="radio" name="luz" value="media"> Luz indirecta</label>
+          <label><input type="radio" name="luz" value="mucha"> Sol directo varias horas</label>
+        </fieldset>
+        <fieldset>
+          <legend>¿Cada cuánto te acordás de regar?</legend>
+          <label><input type="radio" name="riego" value="nunca" required> Casi nunca</label>
+          <label><input type="radio" name="riego" value="semanal"> Una vez por semana</label>
+          <label><input type="radio" name="riego" value="seguido"> Me encanta regar</label>
+        </fieldset>
+        <fieldset>
+          <legend>¿Hay mascotas en casa?</legend>
+          <label><input type="radio" name="mascotas" value="si" required> Sí</label>
+          <label><input type="radio" name="mascotas" value="no"> No</label>
+        </fieldset>
+        <button type="submit" class="btn">Ver mi planta</button>
+      </form>
+      <div class="recomendacion" id="recomendacion" role="status" hidden></div>
+    </section>
+
+    <section class="catalogo">
+      <h2>Todas las plantas</h2>
+      <div class="filtros" role="group" aria-label="Filtrar por luz">
+        <button data-luz="todas" aria-pressed="true">Todas</button>
+        <button data-luz="poca" aria-pressed="false">Poca luz</button>
+        <button data-luz="media" aria-pressed="false">Luz indirecta</button>
+        <button data-luz="mucha" aria-pressed="false">Sol directo</button>
+      </div>
+      <div class="plantas" id="plantas"></div>
+    </section>
+  </main>
+
+  <footer class="pie">EcoVerde · Proyecto de práctica con formularios, SVG y localStorage</footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
