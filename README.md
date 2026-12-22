@@ -4,7 +4,7 @@
 
 Vivero online con un test de 3 preguntas que recomienda la planta ideal, catálogo filtrable por luz y favoritos que se guardan en el navegador.
 
-**🔗 Demo en vivo:** https://rumenco1221.github.io/eco-verde/
+**🔗 Demo en vivo:** https://estela-oviedo-data.github.io/eco-verde/
 
 ![Captura de EcoVerde en escritorio](images/captura-escritorio.png)
 
@@ -55,7 +55,7 @@ eco-verde/
 
 ## ▶️ Cómo verlo
 
-1. Descargá o cloná el repositorio: `git clone https://github.com/Rumenco1221/eco-verde.git`
+1. Descargá o cloná el repositorio: `git clone https://github.com/estela-oviedo-data/eco-verde.git`
 2. Abrí `index.html` con doble clic, o usá la extensión **Live Server** de VS Code.
 
 ## ✅ Pruebas
@@ -77,7 +77,7 @@ Verifica SEO básico, semántica, accesibilidad de imágenes y que existan los a
 ## 👩‍💻 Autora
 
 **Estela Oviedo Cortez** — Desarrolladora Full Stack en formación.
-[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/Rumenco1221)
+[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/estela-oviedo-data)
 
 ## 📄 Licencia
 
